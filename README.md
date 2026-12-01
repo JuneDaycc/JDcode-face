@@ -14,9 +14,7 @@
 
 ```
 main.py                  # 入口：加载配置并启动应用
-applications/            # 刷脸支付主流程
 components/
-  face_detect/           # YOLOv3 人脸检测
   face_detect_V5/        # YOLOv5 人脸检测
   face_euler_angle/      # 欧拉角（姿态）估计
   face_multi_task/       # 性别/年龄/关键点多任务
