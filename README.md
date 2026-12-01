@@ -19,7 +19,7 @@ components/
   face_euler_angle/      # 欧拉角（姿态）估计
   face_multi_task/       # 性别/年龄/关键点多任务
   insight_face/          # 人脸特征提取与比对
-lib/facepay_lib/         # 配置、业务逻辑、商品图、底库构建工具
+lib/facepay_lib/         # 配置
 ```
 
 ## 效果展示
